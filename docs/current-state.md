@@ -3,15 +3,16 @@
 
 ## 현재 구성과 길찾기.
 
-README는 시작 안내, GUIDE는 사용법, AGENTS와 rules는 행동 규칙이다. [스킬 카탈로그](../Skill/CATALOG.md)는 출처별 설명 146개, 직접·시스템 보완 16개, 플러그인 패키지와 전문 가이드 108개, [자체 제작 원본](../Owned-Skills/README.md) 26개를 연결해 총 296개 주소를 등록한다. 상세 설명은 28그룹과 자체 제작 패키지에서 관리한다. [MCP 안내](../MCP/README.md)는 도구별 실행 조건과 작성 당시 상태를 안내한다.
+README는 시작 안내, GUIDE는 사용법, AGENTS와 rules는 행동 규칙이다. [스킬 카탈로그](../Skill/CATALOG.md)는 출처별 설명 162개, 직접·시스템 보완 16개, 플러그인 패키지와 전문 가이드 108개, [자체 제작 원본](../Owned-Skills/README.md) 26개를 연결해 총 312개 주소를 등록한다. 상세 설명은 30그룹과 자체 제작 패키지에서 관리한다. [MCP 안내](../MCP/README.md)는 도구별 실행 조건과 작성 당시 상태를 안내한다.
 
-[분야별 전체 스킬 안내](../Skill/BY-TASK.md)는 296개 등록 주소를 16개 분야에 연결한다. 엑셀 관련 32개 항목은 파일 편집·live Excel·데이터 분석·추출·금융 모델을 다룬다. [2026-11-12 조사](../references/skill-inventory-2026-11-12.json)는 당시 294개 주소의 설치·노출과 제외 사유를 기록한다.
+[분야별 전체 스킬 안내](../Skill/BY-TASK.md)는 312개 등록 주소를 16개 분야에 연결한다. 엑셀 관련 32개 항목은 파일 편집·live Excel·데이터 분석·추출·금융 모델을 다룬다. [2026-11-12 조사](../references/skill-inventory-2026-11-12.json)는 당시 294개 주소의 설치·노출과 제외 사유를 기록한다.
 
 | 필요한 안내. | 기준 문서. |
 |---|---|
 | Anthropic 19개 이름·이전·명시 호출 10개. | [전역 설치 안내](../Skill/anthropic-skills/README.md), [고정 명세](../references/anthropic-skills.lock.json). |
 | PPT Master·OfficeCLI·Huashu Design. | [설치·전용 런타임·명시 호출 안내](../Skill/office-design-tools/README.md), [고정 명세](../references/office-design-tools.lock.json). |
 | Hallmark·Impeccable. | [새 웹페이지 디자인](../Skill/office-design-tools/README.md#hallmark), [웹·앱 UI 진단과 개선](../Skill/office-design-tools/README.md#impeccable). |
+| Vercel과 UI UX Pro Max. | [전역 설치](../Skill/README.md#codex-web-skills), [Vercel 9개](../Skill/vercel-agent-skills/README.md), [디자인 7개](../Skill/ui-ux-pro-max/README.md). |
 | Unity MCP와 프로젝트 연결. | [Coplay·Funplay 안내](../MCP/coplay-funplay-unity-mcp.md). |
 | 다른 AI로 이식하거나 현재 도구 확인. | [PORTABILITY](../PORTABILITY.md), [사용 안내](../GUIDE.md). |
 | 실행 기록·과거 주소·버전별 증거. | [작업 기록 목차](history/README.md). |
@@ -19,6 +20,8 @@ README는 시작 안내, GUIDE는 사용법, AGENTS와 rules는 행동 규칙이
 종료한 설계·계획·리뷰 54개는 작업별 기록 20개로 보관한다. 과거의 설치 수·미푸시·대기 문구는 당시 상태이며 현재 지시가 아니다. 최초 파일 배치·새 프로세스 발견·실제 기능 수행은 서로 다른 검증이다.
 
 ## 확인된 기능과 남은 경계.
+
+- 2026-12-20에 Vercel Agent Skills 9개와 UI UX Pro Max 7개의 전역 설치를 검증했다. 고정 커밋의 패키지 파일 590개를 대조하고 새 Codex 프로세스에서 16개 이름이 모두 활성 상태로 발견됨을 확인했다. 웹 지침 파일의 해시와 UI UX Pro Max의 로컬 디자인 시스템 검색을 확인했다. 실제 배포·인증과 외부 이미지 생성은 수행하지 않았다.
 
 - Anthropic 설치·중복 조사는 [설치 기록](history/2026-11-12-anthropic-skills.md#review)에 있다. 별도 [실제 작업 검증](history/2026-11-12-anthropic-functional.md#review)은 대표 통과 13개·조건부 5개·SWC 번들 실패 1개다. Windows Office helper의 AF_UNIX·렌더·재계산과 웹 helper의 자동 자식 서버 정리 문제를 통과 처리하지 않는다.
 - Office/design 세 도구의 [별도 샘플](history/2026-11-12-office-design-tools.md#review)은 파일 생성·변환·수식 캐시·HTML 렌더와 실패 조건을 확인했다. 전용 Python과 Huashu 브라우저 경로가 필요하며 실제 Office 렌더 동일성·외부 API·전체 기능은 미검증이다. 다른 Anthropic helper의 실패를 수정한 증거는 아니다.

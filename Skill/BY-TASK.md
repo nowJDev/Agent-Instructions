@@ -1,17 +1,17 @@
 <!-- 전체 등록 항목을 분야별로 연결하고 빠른 선택과 호출 상태를 구분한다. -->
 # 분야별 전체 스킬 안내.
 
-엑셀·PPT 등 **하려는 작업에서 전체 등록 항목을 찾는 목차**다. 각 분야의 빠른 선택 뒤에 전체 목록을 둔다. [전체 카탈로그](CATALOG.md)의 설명·원본 주소 296개 모두가 최소 한 분야에 있으며, 같은 도구는 여러 분야에 나타날 수 있다.
+엑셀·PPT 등 **하려는 작업에서 전체 등록 항목을 찾는 목차**다. 각 분야의 빠른 선택 뒤에 전체 목록을 둔다. [전체 카탈로그](CATALOG.md)의 설명·원본 주소 312개 모두가 최소 한 분야에 있으며, 같은 도구는 여러 분야에 나타날 수 있다.
 
 기존 설명·과거 배포·자체 제작 원본과 조사 당시의 직접 설치·플러그인 제공을 구분한다. 세션 노출은 실제 실행·인증 성공과 다르며, 명시 정책·직접 비노출·상위 라우터 조건을 각 행과 상세 설명에서 확인한다. 문서 추가는 설치·호출 정책을 변경하지 않는다. [출처·집계 안내](README.md)와 [조사 증거](../references/skill-inventory-2026-11-12.json)는 날짜가 있는 기준이며 이후 설치 변경은 다시 대조해야 한다.
 
 | 분야 | 등록 주소 수 |
 |---|---|
 | [엑셀·스프레드시트](#task-excel). | 32개. |
-| [PPT·발표자료](#task-ppt). | 13개. |
-| [Word·한글·PDF·보고서](#task-documents). | 20개. |
-| [이미지·시각 디자인·캐릭터](#task-visual-design). | 11개. |
-| [웹·앱 UI·Figma](#task-web-ui). | 25개. |
+| [PPT·발표자료](#task-ppt). | 14개. |
+| [Word·한글·PDF·보고서](#task-documents). | 21개. |
+| [이미지·시각 디자인·캐릭터](#task-visual-design). | 14개. |
+| [웹·앱 UI·Figma](#task-web-ui). | 33개. |
 | [데이터 분석·지표·시각화](#task-data-analysis). | 22개. |
 | [검색·자료 수집·리서치](#task-research). | 20개. |
 | [개발 설계·구현](#task-development). | 25개. |
@@ -22,7 +22,7 @@
 | [지식 관리·협업·Notion·Pages](#task-knowledge-management). | 19개. |
 | [금융·투자·재무 모델](#task-finance). | 46개. |
 | [음악·팟캐스트·Spotify](#task-music). | 5개. |
-| [배포·인프라](#task-deployment). | 16개. |
+| [배포·인프라](#task-deployment). | 19개. |
 
 <a id="task-excel"></a>
 ## 엑셀·스프레드시트.
@@ -113,6 +113,7 @@ PPTX와 Figma Slides 등 편집 대상과 제작 방식을 확인한다.
 | PPTX 생성·편집. | [anthropic-pptx](anthropic-skills/README.md#anthropic-pptx). | `$anthropic-pptx` 명시 호출. 보조 도구와 슬라이드 렌더링을 확인한다. |
 | SVG 기반의 편집 가능한 PPTX 제작. | [ppt-master](office-design-tools/README.md#ppt-master). | `$ppt-master` 명시 호출. SVG 품질 검사 후 내보내기·재열기를 확인한다. |
 | HTML 기반 디자인과 PPTX 제작. | [huashu-design](office-design-tools/README.md#huashu-design). | `$huashu-design` 명시 호출. 해당 제작 경로의 실제 가용 기능을 확인한다. |
+| 브라우저에서 발표할 HTML 슬라이드 제작. | [slides](ui-ux-pro-max/README.md#slides). | 반응형 레이아웃과 차트를 확인한다. PPTX 파일 제작과 구분한다. |
 | CLI로 PPTX 읽기·생성·편집. | [officecli](office-design-tools/README.md#officecli). | `$officecli` 명시 호출. PPTX 전문 가이드와 렌더 조건을 확인한다. |
 | Figma Slides 편집. | [figma-use-slides](figma/README.md#figma-use-slides), [figma-use](figma/README.md#figma-use). | Figma Slides가 편집 대상일 때 선택한다. 기반 스킬과 도구·인증이 필요하다. |
 | 슬라이드의 시각 테마 적용. | [anthropic-theme-factory](anthropic-skills/README.md#anthropic-theme-factory). | 제작 도구와 함께 쓰는 보조 스킬이다. 기존 브랜드와 가독성을 확인한다. |
@@ -134,6 +135,7 @@ PPTX와 Figma Slides 등 편집 대상과 제작 방식을 확인한다.
 | [huashu-design](office-design-tools/README.md#huashu-design). | HTML 기반 웹·앱·PPTX 디자인을 만드는 명시 호출 전용 스킬. | office-design-tools · 명시 호출 전용. 설치 파일 확인·현재 세션 비노출. 명시 호출 전용이며 실제 실행 조건을 상세 안내에서 확인한다. |
 | [officecli](office-design-tools/README.md#officecli). | Office 없는 DOCX·XLSX·PPTX CLI와 명시 호출 전용 연동 스킬. | office-design-tools · 명시 호출 전용. 설치 파일 확인·현재 세션 비노출. 명시 호출 전용이며 실제 실행 조건을 상세 안내에서 확인한다. |
 | [ppt-master](office-design-tools/README.md#ppt-master). | SVG에서 편집 가능한 PowerPoint를 만드는 명시 호출 전용 스킬. | office-design-tools · 명시 호출 전용. 설치 파일 확인·현재 세션 비노출. 명시 호출 전용이며 실제 실행 조건을 상세 안내에서 확인한다. |
+| [slides](ui-ux-pro-max/README.md#slides). | 발표 목적에 맞춰 HTML 슬라이드를 구성하고 Chart.js로 데이터를 시각화한다. | UI UX Pro Max · 브라우저에서 화면 크기별 배치와 차트 표시를 확인한다. |
 
 <a id="task-documents"></a>
 ## Word·한글·PDF·보고서.
@@ -151,6 +153,7 @@ PPTX와 Figma Slides 등 편집 대상과 제작 방식을 확인한다.
 | HWP·HWPX와 한국 공문서 작업. | [kordoc](kordoc/README.md#kordoc). | 원본 형식과 지원하는 읽기·작성·검증 경로를 확인한다. |
 | PDF 읽기·작성·변환. | [anthropic-pdf](anthropic-skills/README.md#anthropic-pdf). | `$anthropic-pdf` 명시 호출. 텍스트 추출과 화면 렌더링을 구분한다. |
 | 제안서·기술 문서의 내용 공동 작성. | [anthropic-doc-coauthoring](anthropic-skills/README.md#anthropic-doc-coauthoring). | 초안·구조·독자 검토용이다. 파일 형식별 제작 도구와 조합한다. |
+| 문서의 문체와 어조 검토. | [writing-guidelines](vercel-agent-skills/README.md#writing-guidelines). | Vercel의 글쓰기 지침을 적용할 파일이나 패턴을 지정한다. |
 | 로컬 자료에 근거한 한국어 일일 업무보고. | [daily-work-report · 자체 제작](../Owned-Skills/daily-work-report/SKILL.md). | 지정 자료·업무명·형식을 기준으로 작성한다. |
 | 사내 공지·상태 보고 등 내부 커뮤니케이션. | [anthropic-internal-comms](anthropic-skills/README.md#anthropic-internal-comms). | 독자·조직 문체·공개 범위를 확인한다. 작성과 외부 전송은 별개다. |
 
@@ -177,6 +180,7 @@ PPTX와 Figma Slides 등 편집 대상과 제작 방식을 확인한다.
 | [firecrawl-parse](firecrawl/README.md#firecrawl-parse). | 로컬 파일(PDF/DOCX/XLSX/HTML 등)을 클린 마크다운으로 변환해 디스크에 저장하는 스킬. | firecrawl · 조사 세션 노출. 현재 스킬 설명의 적용 조건과 실제 도구·인증 가용성을 확인한다. |
 | [kordoc](kordoc/README.md#kordoc). | HWP·HWPX·HWPML과 한국 공문서를 읽고, 생성·채움·편집·비교·검증·미리보기하는 스킬. | kordoc · 조사 세션 노출. 현재 스킬 설명의 적용 조건과 실제 도구·인증 가용성을 확인한다. |
 | [officecli](office-design-tools/README.md#officecli). | Office 없는 DOCX·XLSX·PPTX CLI와 명시 호출 전용 연동 스킬. | office-design-tools · 명시 호출 전용. 설치 파일 확인·현재 세션 비노출. 명시 호출 전용이며 실제 실행 조건을 상세 안내에서 확인한다. |
+| [writing-guidelines](vercel-agent-skills/README.md#writing-guidelines). | 문서의 표현·문체·어조를 검토하고 문제 위치를 파일과 줄 번호로 표시한다. | Vercel Agent Skills · 검토할 때마다 공개 원본에서 최신 글쓰기 지침을 읽을 수 있어야 한다. |
 | [daily-work-report](../Owned-Skills/daily-work-report/SKILL.md). | 지정한 로컬 자료와 업무명·템플릿을 근거로 한국어 일일 업무보고를 작성한다. | 자체 제작 공개 패키지 · 조사 세션 노출. 설치된 자체 제작 구현을 사용하며 실제 입력·호스트·도구 조건과 검증 절차를 확인한다. |
 
 <a id="task-visual-design"></a>
@@ -189,6 +193,7 @@ PPTX와 Figma Slides 등 편집 대상과 제작 방식을 확인한다.
 | 하려는 작업 | 도구와 상세 안내 | 선택·호출 조건 |
 |---|---|---|
 | 포스터 등 PNG·PDF 시각 작품. | [anthropic-canvas-design](anthropic-skills/README.md#anthropic-canvas-design). | 폰트·렌더링 환경과 최종 표시를 확인한다. |
+| 브랜드 정체성 수립과 시각 자산 제작. | [brand](ui-ux-pro-max/README.md#brand), [design](ui-ux-pro-max/README.md#design). | 브랜드 원칙을 정할 때는 `brand`, 로고·아이콘 등 산출물을 만들 때는 `design`을 선택한다. |
 | 코드와 매개변수로 생성형 시각 작품 제작. | [anthropic-algorithmic-art](anthropic-skills/README.md#anthropic-algorithmic-art). | 조절 가능한 패턴·시각 효과를 만들 때 사용한다. |
 | Slack용 애니메이션 GIF 제작. | [anthropic-slack-gif-creator](anthropic-skills/README.md#anthropic-slack-gif-creator). | 크기·프레임·용량·재생을 확인한다. 게시 권한을 포함하지 않는다. |
 | 문서·슬라이드·웹에 공통 테마 적용. | [anthropic-theme-factory](anthropic-skills/README.md#anthropic-theme-factory). | 기존 브랜드·가독성을 확인하는 보조 스킬이다. |
@@ -209,6 +214,9 @@ PPTX와 Figma Slides 등 편집 대상과 제작 방식을 확인한다.
 | [anthropic-slack-gif-creator](anthropic-skills/README.md#anthropic-slack-gif-creator). | Slack에 사용할 애니메이션 GIF를 만드는 스킬. | anthropic-skills · 조사 세션 노출. 현재 스킬 설명의 적용 조건과 실제 도구·인증 가용성을 확인한다. |
 | [anthropic-theme-factory](anthropic-skills/README.md#anthropic-theme-factory). | 문서·슬라이드·웹 산출물에 일관된 시각 테마를 적용하는 스킬. | anthropic-skills · 조사 세션 노출. 현재 스킬 설명의 적용 조건과 실제 도구·인증 가용성을 확인한다. |
 | [huashu-design](office-design-tools/README.md#huashu-design). | HTML 기반 웹·앱·PPTX 디자인을 만드는 명시 호출 전용 스킬. | office-design-tools · 명시 호출 전용. 설치 파일 확인·현재 세션 비노출. 명시 호출 전용이며 실제 실행 조건을 상세 안내에서 확인한다. |
+| [banner-design](ui-ux-pro-max/README.md#banner-design). | 소셜 미디어·광고·웹·인쇄용 배너의 구도와 스타일을 설계한다. | UI UX Pro Max · 게시 매체와 크기, 사용할 이미지의 출처와 권한을 확인한다. |
+| [brand](ui-ux-pro-max/README.md#brand). | 브랜드의 어조·시각 정체성·핵심 메시지를 정리하고 일관성을 검토한다. | UI UX Pro Max · 기존 브랜드 지침과 적용할 자료를 확인한다. |
+| [design](ui-ux-pro-max/README.md#design). | 로고·아이콘·목업 등 제작물에 맞는 디자인 절차를 선택한다. | UI UX Pro Max · 외부 이미지 생성 서비스를 쓸 때는 전송 범위·인증·비용을 확인한다. |
 
 <a id="task-web-ui"></a>
 ## 웹·앱 UI·Figma.
@@ -220,6 +228,9 @@ PPTX와 Figma Slides 등 편집 대상과 제작 방식을 확인한다.
 | 하려는 작업 | 도구와 상세 안내 | 선택·호출 조건 |
 |---|---|---|
 | 프런트엔드 화면의 시각 방향과 UI 구현. | [anthropic-frontend-design](anthropic-skills/README.md#anthropic-frontend-design). | 기존 `frontend-design` 배포 설명과 구분한다. 실제 브라우저로 검증한다. |
+| 웹·앱의 색상·서체·레이아웃과 UX 설계. | [ui-ux-pro-max](ui-ux-pro-max/README.md#ui-ux-pro-max). | 제품 유형과 구현 환경에 맞는 디자인 자료를 검색한다. |
+| React 컴포넌트 구조와 성능 검토. | [vercel-composition-patterns](vercel-agent-skills/README.md#vercel-composition-patterns), [vercel-react-best-practices](vercel-agent-skills/README.md#vercel-react-best-practices). | 컴포넌트 조합과 데이터 요청·렌더링 성능을 구분한다. |
+| 웹 UI 코드의 접근성·사용성 검토. | [web-design-guidelines](vercel-agent-skills/README.md#web-design-guidelines). | 검토할 파일이나 패턴을 지정하고 패키지에 포함된 지침을 적용한다. |
 | Figma 화면·레이아웃 제작. | [figma-generate-design](figma/README.md#figma-generate-design). | 현재 Figma 파일·디자인 시스템과 필요한 도구를 확인한다. |
 | Figma 디자인 시스템 구축. | [figma-generate-library](figma/README.md#figma-generate-library). | 변수·토큰·컴포넌트를 구축하거나 갱신할 때 사용한다. |
 | Figma 기반 편집과 새 파일 생성. | [figma-use](figma/README.md#figma-use), [figma-create-new-file](figma/README.md#figma-create-new-file). | 편집·생성 도구의 필수 선행 가이드를 따른다. |
@@ -257,6 +268,14 @@ PPTX와 Figma Slides 등 편집 대상과 제작 방식을 확인한다.
 | [hallmark](office-design-tools/README.md#hallmark). | 새 웹페이지의 시각 방향·레이아웃을 잡고 품질을 검사한다. | Nutlope · Node.js 및 브라우저 검사 조건을 확인한다. |
 | [impeccable](office-design-tools/README.md#impeccable). | 웹·앱 UI의 레이아웃·접근성·반응형 동작을 검토하고 개선한다. | pbakaus · CLI 보조 기능의 엔진과 브라우저 조건을 확인한다. |
 | [playground](playground/README.md#playground). | 컨트롤·라이브 프리뷰·프롬프트 출력을 갖춘 자기완결형 단일 HTML 인터랙티브 탐색기를 만드는 스킬. | playground · 조사 세션 노출. 현재 스킬 설명의 적용 조건과 실제 도구·인증 가용성을 확인한다. |
+| [design-system](ui-ux-pro-max/README.md#design-system). | 디자인 토큰을 기본값·의미·컴포넌트 계층으로 구성하고 CSS 변수와 컴포넌트 사양을 정리한다. | UI UX Pro Max · 기존 토큰 체계와 브랜드 지침을 확인한다. |
+| [ui-styling](ui-ux-pro-max/README.md#ui-styling). | shadcn/ui와 Tailwind CSS로 반응형 UI와 테마를 구현한다. | UI UX Pro Max · 프로젝트의 구성과 키보드 접근성·화면 크기별 동작을 확인한다. |
+| [ui-ux-pro-max](ui-ux-pro-max/README.md#ui-ux-pro-max). | 웹·모바일·데스크톱 UI에 맞는 스타일·색상·서체와 UX 지침을 찾아 적용한다. | UI UX Pro Max · 로컬 검색에는 Python과 검색 스크립트·데이터가 필요하다. |
+| [vercel-composition-patterns](vercel-agent-skills/README.md#vercel-composition-patterns). | React 컴포넌트의 복잡한 옵션을 조합 가능한 구조로 정리한다. | Vercel Agent Skills · 컴포넌트 API와 사용 중인 React 버전을 확인한다. |
+| [vercel-react-best-practices](vercel-agent-skills/README.md#vercel-react-best-practices). | React·Next.js의 데이터 요청·번들 크기·렌더링 성능을 개선한다. | Vercel Agent Skills · 대상 코드와 성능 측정 결과를 대조한다. |
+| [vercel-react-native-skills](vercel-agent-skills/README.md#vercel-react-native-skills). | React Native·Expo 앱의 목록·애니메이션·네이티브 모듈을 구현하고 최적화한다. | Vercel Agent Skills · 대상 모바일 플랫폼과 API 지원 범위를 확인한다. |
+| [vercel-react-view-transitions](vercel-agent-skills/README.md#vercel-react-view-transitions). | React의 `ViewTransition`으로 페이지 이동과 공유 요소의 전환 효과를 구현한다. | Vercel Agent Skills · React·프레임워크 버전과 브라우저 지원 여부를 확인한다. |
+| [web-design-guidelines](vercel-agent-skills/README.md#web-design-guidelines). | 웹 UI 코드의 접근성·사용성 문제를 파일과 줄 번호로 보고한다. | Vercel Agent Skills · 패키지에 포함된 `references/command.md`를 기준으로 검토한다. |
 | [figma-generate-project-plan](../Owned-Skills/figma-generate-project-plan/SKILL.md). | PRD를 FigJam 프로젝트 계획으로 정리하고 실제 도구 조건에 맞춰 반영한다. | 자체 제작 공개 패키지 · 조사 세션 노출. 설치된 자체 제작 구현을 사용하며 실제 입력·호스트·도구 조건과 검증 절차를 확인한다. |
 
 <a id="task-data-analysis"></a>
@@ -706,6 +725,8 @@ PPTX와 Figma Slides 등 편집 대상과 제작 방식을 확인한다.
 
 | 하려는 작업 | 도구와 상세 안내 | 선택·호출 조건 |
 |---|---|---|
+| Vercel Agent Skills로 앱·웹사이트 배포. | [deploy-to-vercel](vercel-agent-skills/README.md#deploy-to-vercel). | 대상 팀과 프로젝트를 확인한다. 프로덕션 배포는 명시 요청이 필요하다. |
+| Vercel 비용·성능 진단. | [vercel-optimize](vercel-agent-skills/README.md#vercel-optimize). | 배포된 프로젝트의 사용량과 성능 지표를 확인한다. |
 | Vercel 배포·상태 확인. | [deploy](_disabled/vercel/README.md#deploy), [status](_disabled/vercel/README.md#status). | 조회와 배포를 구분하고 배포 대상·승인 범위를 확인한다. |
 | Railway 앱·DB·호스팅 운영. | [use-railway](_disabled/railway/README.md#use-railway). | 실제 CLI·계정·프로젝트와 변경 권한을 확인한다. |
 | Neon 데이터베이스 운영·전송량 조사. | [neon-postgres](_disabled/neon/README.md#neon-postgres), [neon-postgres-egress-optimizer](_disabled/neon/README.md#neon-postgres-egress-optimizer). | 원문·연결·인증 조건을 상세 안내에서 확인한다. |
@@ -714,6 +735,9 @@ PPTX와 Figma Slides 등 편집 대상과 제작 방식을 확인한다.
 
 | 스킬·설명과 상세 안내 | 역할 | 출처·호출 조건 |
 |---|---|---|
+| [deploy-to-vercel](vercel-agent-skills/README.md#deploy-to-vercel). | 앱·웹사이트를 Vercel에 배포하고 배포 URL과 상태를 확인한다. | Vercel Agent Skills · 미리보기 배포가 기본이다. 프로덕션 배포와 Git 푸시는 각각 승인 범위를 확인한다. |
+| [vercel-cli-with-tokens](vercel-agent-skills/README.md#vercel-cli-with-tokens). | 토큰 인증으로 Vercel CLI에서 프로젝트·환경 변수·배포를 관리한다. | Vercel Agent Skills · 대상 팀과 토큰 권한을 확인하고 인증 값은 로그와 저장소에 남기지 않는다. |
+| [vercel-optimize](vercel-agent-skills/README.md#vercel-optimize). | 배포된 프로젝트의 사용량·성능 지표와 코드에 근거해 비용·성능 개선안의 우선순위를 정한다. | Vercel Agent Skills · 지표와 설정을 조회할 권한을 확인한다. |
 | [neon-postgres](_disabled/neon/README.md#neon-postgres). | Neon 서버리스 Postgres 프로젝트와 데이터베이스를 관리하는 에이전트 스킬 (Neon MCP 서버와 연계). | _disabled/neon · 작성 당시 비활성. 현재 설치·활성·인증을 별도 확인한다. |
 | [neon-postgres-egress-optimizer](_disabled/neon/README.md#neon-postgres-egress-optimizer). | Neon Postgres의 데이터 송신(egress) 비용/트래픽을 최적화하는 에이전트 스킬 (neon 플러그인 동봉). | _disabled/neon · 작성 당시 비활성. 현재 설치·활성·인증을 별도 확인한다. |
 | [use-railway](_disabled/railway/README.md#use-railway). | Railway 인프라(계정 가입/로그인, 프로젝트·서비스·DB·버킷 생성, 배포, 환경/변수, 도메인, 장애 진단, 메트릭, 에이전트 도구 설정)를 CLI/MCP로 운영하는 스킬. | _disabled/railway · 작성 당시 비활성. 현재 설치·활성·인증을 별도 확인한다. |

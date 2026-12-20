@@ -4,11 +4,11 @@
 
 ## 최신 전수 대조와 집계.
 
-**설명·원본 주소 296개를 16개 분야에서 찾을 수 있다.** 2026-11-12의 [조사 증거](../references/skill-inventory-2026-11-12.json)는 당시 등록 주소 294개와 직접 패키지·플러그인 루트를 대조한 기록이다. 이후 Office·디자인 그룹에 Hallmark와 Impeccable을 추가했다. 등록 주소에는 같은 이름의 다른 구현·과거 배포 설명·라우터 하위 전문 가이드도 포함된다.
+**설명·원본 주소 312개를 16개 분야에서 찾을 수 있다.** 2026-11-12의 [조사 증거](../references/skill-inventory-2026-11-12.json)는 당시 등록 주소 294개와 직접 패키지·플러그인 루트를 대조한 기록이다. 이후 Office·디자인 그룹에 Hallmark와 Impeccable을 추가하고 Vercel Agent Skills 9개와 UI UX Pro Max 7개를 등록했다. 등록 주소에는 같은 이름의 다른 구현·과거 배포 설명·라우터 하위 전문 가이드도 포함된다.
 
 | 집계 대상 | 개수와 경계 |
 |---|---|
-| 출처별 설명. | 일반 124개·작성 당시 OFF 22개, 합계 146개·26그룹이다. |
+| 출처별 설명. | 일반 140개·작성 당시 OFF 22개, 합계 162개·28그룹이다. |
 | 추가한 직접·시스템 설명. | [기존 목록에 없던 16개](codex-local/README.md)를 보완한다. |
 | 현재 선택 플러그인의 패키지·전문 가이드. | [108개 설명](codex-plugins/README.md) 중 59개가 조사 세션에 노출됐고 49개는 직접 비노출이다. |
 | 자체 제작 실행 원본. | 기존 [26패키지](../Owned-Skills/README.md)를 동명 내장·플러그인 설명과 구분해 전체 목록에 연결한다. |
@@ -16,7 +16,7 @@
 | 조사 세션에 노출된 항목. | 위 유효 패키지 중 181개다. 실행·인증 성공 수가 아니다. |
 | 독립 패키지에서 제외한 후보. | `firecrawl-cli`·`skill-gen` 두 디렉터리는 루트 `SKILL.md`가 없다. 과거 설명은 보존한다. |
 
-새 두 설명 그룹을 포함해 상세 설명은 28개 그룹 README에서 관리하고 자체 제작 원본은 기존 패키지 경로를 유지한다. 캐시의 모든 버전이나 `node_modules`·`references` 내부 가이드는 독립 패키지로 합산하지 않는다. 플러그인 49개 직접 비노출 항목은 금융 라우터 전문 가이드 44개와 Data의 명시 정책 부속 항목 5개다. 파일 존재·세션 노출·명시 호출·라우터 선택과 실제 실행은 별도로 확인한다. 이후 설치·세션 변경은 재조사해야 한다.
+직접·시스템과 플러그인 설명까지 합쳐 상세 설명은 30개 그룹 README에서 관리하고 자체 제작 원본은 기존 패키지 경로를 유지한다. 캐시의 모든 버전이나 `node_modules`·`references` 내부 가이드는 독립 패키지로 합산하지 않는다. 플러그인 49개 직접 비노출 항목은 금융 라우터 전문 가이드 44개와 Data의 명시 정책 부속 항목 5개다. 파일 존재·세션 노출·명시 호출·라우터 선택과 실제 실행은 별도로 확인한다. 이후 설치·세션 변경은 재조사해야 한다.
 
 ## 기존 출처와 설치 기록.
 
@@ -77,6 +77,8 @@ Claude Code 내장 스킬. 별도 파일 없이 하네스에 내장.
 | [playground](playground/) | 1 | `playground/` | 인터랙티브 HTML 플레이그라운드 |
 | [kordoc](kordoc/) | 1 | `kordoc/` | 한국 공문서 읽기·생성·채움·편집·검증 |
 | [anthropic-skills](anthropic-skills/) | 19 | `anthropic-skills/` | Anthropic 원본을 `anthropic-` 이름으로 전역 설치하는 안내 |
+| [Vercel Agent Skills](vercel-agent-skills/) | 9 | `vercel-agent-skills/` | React, 웹·문서 검토, 배포·CLI와 비용 최적화 |
+| [UI UX Pro Max](ui-ux-pro-max/) | 7 | `ui-ux-pro-max/` | UI 설계와 스타일, 브랜드·배너·슬라이드 |
 | [office-design-tools](office-design-tools/) | 5 | `office-design-tools/` | PPT Master·OfficeCLI·Huashu Design·Hallmark·Impeccable의 설치·실행 안내 |
 
 `frontend-design`·`skill-creator` 그룹은 기존 Anthropic 플러그인 배포 경로의 설명으로 보존한다. 이번 Codex 설치에서는 해당 전역 실행본을 `anthropic-frontend-design`·`anthropic-skill-creator`로 이전한다. 자체 제작 `claude-api`와 OpenAI 내장 `skill-creator`는 별개로 보존한다. [이전·중복 처리와 호출 정책](anthropic-skills/README.md#설치와-중복-처리)을 따른다.
@@ -131,9 +133,21 @@ Claude Code 내장 스킬. 별도 파일 없이 하네스에 내장.
 | `anthropic-skills` | [anthropics/skills](https://github.com/anthropics/skills), [고정 커밋·전역 설치 안내](anthropic-skills/README.md) | 원본 각 패키지의 라이선스·공통 고지를 보존한다. |
 | `ppt-master`·`officecli`·`huashu-design` | [출처·고정 버전·전역 설치 안내](office-design-tools/README.md) | PPT Master MIT·OfficeCLI Apache-2.0·Huashu MIT 및 일부 스티커 PolyForm Shield 예외를 보존한다. |
 | `hallmark` | [출처와 설치 안내](office-design-tools/README.md#hallmark) | MIT |
+| `vercel-agent-skills` | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills), [고정 버전 9개](vercel-agent-skills/README.md) | 원본 README에 MIT 명시. |
+| `ui-ux-pro-max` | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill), [고정 버전 7개](ui-ux-pro-max/README.md) | MIT 및 동봉 자료별 고지 확인. |
 | `impeccable` | [출처와 설치 안내](office-design-tools/README.md#impeccable) | Apache-2.0 |
 
 \* atomic-agents는 세션 비노출(카탈로그 외)이나 출처 참고용 기재.
+
+<a id="codex-web-skills"></a>
+### Vercel과 UI UX Pro Max의 Codex 전역 설치
+
+기본 환경 설정과 별도로 요청한 묶음만 설치한다. [Vercel 9개](vercel-agent-skills/README.md)와 [UI UX Pro Max 7개](ui-ux-pro-max/README.md)의 각 절에서 고정 커밋, 원본 디렉터리와 설치 이름을 찾을 수 있다.
+
+1. `~/.agents/skills`의 폴더와 각 `SKILL.md`의 `name`을 대조한다. 동명 설치본은 보존하고, 교체가 필요하면 비공개 백업 후 차이를 확인한다. [Skillshare로 관리하는 환경](../GETTING_STARTED.md#skillshare-restore)은 원본에서 작업하고 동기화 전에 충돌을 확인한다.
+2. Codex `skill-installer`에 두 그룹의 고정 원본과 설치 범위를 지정한다. 설치 도우미의 `--repo`에 저장소, `--ref`에 고정 커밋, `--path`에 저장소 내부 스킬 경로를 지정한다. 먼저 빈 임시 폴더를 `--dest`로 지정해 원본과 파일 목록·내용을 대조한다.
+3. 확인한 각 패키지를 `~/.agents/skills/<name>/`에 설치한다. `name`은 원본 `SKILL.md`의 이름이다. 참고 자료·스크립트·라이선스까지 함께 보존한다. 동일한 스킬을 프로젝트 폴더에도 복사하면 중복 노출될 수 있다.
+4. 새 Codex 프로세스에서 요청한 이름과 실제 설치 경로를 대조하고 각 그룹의 확인 절차를 수행한다. 설치 요청은 계정 인증이나 배포 권한을 포함하지 않는다.
 
 ### 마켓플레이스 배포와 실제 원본.
 마켓플레이스는 배포 경로이며 제작자 원본과 구분한다. 개별 플러그인 매니페스트에 repo·license가 없더라도 공개 원본 파일은 별도로 확인할 수 있다. 아래 제작자 원본과 스킬별 고정 커밋은 [전수조사 기록](../references/skill-provenance-2026-11-06.md)을 따른다.
@@ -182,6 +196,6 @@ Claude Code에서 제작자 채널을 선택할 때의 명령은 다음과 같�
 
 ## 분류별 문서 구성.
 
-출처별 146개 설명과 직접·시스템 및 플러그인 설명을 28그룹에서 관리한다. 자체 제작 원본 26개는 기존 패키지에 둔다. [CATALOG](CATALOG.md)의 총 296개 등록 주소와 [분야별 전체 목록](BY-TASK.md)은 같은 항목을 가리킨다. 상세 설명·호출·설치 조건은 출처별 문서에서 관리하고 날짜별 조사 증거에는 등록 주소 또는 제외 사유를 기록한다.
+출처별 162개 설명과 직접·시스템 및 플러그인 설명을 30그룹에서 관리한다. 자체 제작 원본 26개는 기존 패키지에 둔다. [CATALOG](CATALOG.md)의 총 312개 등록 주소와 [분야별 전체 목록](BY-TASK.md)은 같은 항목을 가리킨다. 상세 설명·호출·설치 조건은 출처별 문서에서 관리하고 날짜별 조사 증거에는 등록 주소 또는 제외 사유를 기록한다.
 
 기존 개별 Markdown 주소는 같은 폴더 README.md의 파일명 앵커로 바뀌었다. 예를 들어 _personal/claude-news.md는 [개인 스킬의 claude-news 절](_personal/README.md#claude-news)에서 찾는다. [고정된 이전 버전](https://github.com/nowJDev/Agent-Instructions/tree/a559c66d71aee886e717ff91bffce6270accdb17/Skill)에서 옛 배치를 확인할 수 있다. 기존 그룹에 항목을 추가할 때는 새 파일 대신 해당 README의 절과 CATALOG 링크를 갱신한다.

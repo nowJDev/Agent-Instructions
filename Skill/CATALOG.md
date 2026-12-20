@@ -5,13 +5,13 @@
 
 엑셀·PPT 등 **하려는 작업으로 찾을 때는 [분야별 선택 안내](BY-TASK.md)**를 사용한다. 아래 전체 항목은 기존 출처별 분류로 유지한다.
 
-**설명·원본 주소 296개**를 등록했다. 2026-11-12 전수 대조의 설명 144개, 직접·시스템 보완 16개, 선택 플러그인 패키지·전문 가이드 108개, 자체 제작 원본 26개에 Hallmark·Impeccable 설명을 추가했다. [당시 조사 증거](../references/skill-inventory-2026-11-12.json)는 유효 직접 패키지 244개·세션 노출 181개와 루트 SKILL이 없는 제외 후보 2개를 기록한다.
+**설명·원본 주소 312개**를 등록했다. 2026-11-12 전수 대조의 설명 144개, 직접·시스템 보완 16개, 선택 플러그인 패키지·전문 가이드 108개, 자체 제작 원본 26개에 Hallmark·Impeccable 2개, Vercel Agent Skills 9개, UI UX Pro Max 7개를 추가했다. [당시 조사 증거](../references/skill-inventory-2026-11-12.json)는 유효 직접 패키지 244개·세션 노출 181개와 루트 SKILL이 없는 제외 후보 2개를 기록한다.
 
 ---
 
-## 일반 설명 항목 (124)
+## 일반 설명 항목 (140)
 
-이 절의 일반 124개와 기존 OFF 22개는 합계 146개·26그룹이다. ON/OFF는 작성 당시 Claude Code 환경의 기록이고 실제 발견·의존성 내부 스킬·명시 호출 정책의 경계는 [인덱스](README.md)를 따른다. 기존 `frontend-design`·`skill-creator`의 Codex 전역본은 2026-11-12 설치에서 `anthropic-` 이름으로 이전했으며 아래 원래 이름은 다른 배포 경로의 설명으로 유지한다. `firecrawl-cli`와 `skill-gen`의 현재 Codex 이름·배포 여부는 [해당 안내](firecrawl/)에서 확인한다.
+이 절의 일반 140개와 기존 OFF 22개는 합계 162개·28그룹이다. ON/OFF는 작성 당시 Claude Code 환경의 기록이고 실제 발견·의존성 내부 스킬·명시 호출 정책의 경계는 [인덱스](README.md)를 따른다. 기존 `frontend-design`·`skill-creator`의 Codex 전역본은 2026-11-12 설치에서 `anthropic-` 이름으로 이전했으며 아래 원래 이름은 다른 배포 경로의 설명으로 유지한다. `firecrawl-cli`와 `skill-gen`의 현재 Codex 이름·배포 여부는 [해당 안내](firecrawl/)에서 확인한다.
 
 ### _builtin (13)
 - [**claude-api**](_builtin/README.md#claude-api) — Claude API / Anthropic SDK 레퍼런스 빌트인 스킬. model id·가격·파라미터·스트리밍·tool use·MCP·캐싱·토큰 카운팅·모델 마이그레이션을 다룬다. **Claude/Anthropic 관련 작업 시 파일을 열기 전에 먼저 읽는 트리거 스킬**.
@@ -178,6 +178,26 @@
 - [**huashu-design**](office-design-tools/README.md#huashu-design) — HTML 기반 웹·앱·PPTX 디자인을 만드는 명시 호출 전용 스킬.
 - [**hallmark**](office-design-tools/README.md#hallmark) — 새 웹페이지의 시각 방향·레이아웃을 잡고 품질을 검사하는 스킬.
 - [**impeccable**](office-design-tools/README.md#impeccable) — 웹·앱 UI의 레이아웃·접근성·반응형 동작을 검토하고 개선하는 스킬.
+
+### vercel-agent-skills (9)
+- [**vercel-composition-patterns**](vercel-agent-skills/README.md#vercel-composition-patterns) — React 컴포넌트를 조합해 복잡한 속성 설정을 줄이고 재사용 가능한 API를 설계하는 스킬.
+- [**vercel-react-best-practices**](vercel-agent-skills/README.md#vercel-react-best-practices) — React·Next.js의 데이터 요청·렌더링·번들 크기를 점검하고 성능을 개선하는 스킬.
+- [**vercel-react-native-skills**](vercel-agent-skills/README.md#vercel-react-native-skills) — React Native·Expo 앱의 목록 성능·애니메이션·네이티브 모듈 연동을 다루는 스킬.
+- [**vercel-react-view-transitions**](vercel-agent-skills/README.md#vercel-react-view-transitions) — React의 View Transition API로 화면 이동·목록 재정렬·공유 요소의 전환 효과를 구현하는 스킬.
+- [**web-design-guidelines**](vercel-agent-skills/README.md#web-design-guidelines) — Web Interface Guidelines에 따라 웹 UI 코드의 접근성과 사용성을 검토하는 스킬.
+- [**deploy-to-vercel**](vercel-agent-skills/README.md#deploy-to-vercel) — 프로젝트 연결과 인증 상태를 확인하고 요청한 앱·웹사이트를 Vercel에 배포하는 스킬.
+- [**vercel-cli-with-tokens**](vercel-agent-skills/README.md#vercel-cli-with-tokens) — 토큰으로 인증한 Vercel CLI로 프로젝트·배포·환경 변수를 관리하는 스킬.
+- [**vercel-optimize**](vercel-agent-skills/README.md#vercel-optimize) — 배포한 프로젝트의 Vercel 사용량·성능 지표를 코드와 대조해 비용·성능 개선 순위를 정하는 스킬.
+- [**writing-guidelines**](vercel-agent-skills/README.md#writing-guidelines) — Vercel의 글쓰기 지침에 따라 문서와 일반 글의 문체·어조를 검토하는 스킬.
+
+### ui-ux-pro-max (7)
+- [**design**](ui-ux-pro-max/README.md#design) — 로고·아이콘·브랜드 모형·소셜 이미지 등 다양한 시각 자료의 제작을 안내하는 스킬.
+- [**brand**](ui-ux-pro-max/README.md#brand) — 브랜드의 문체·시각 요소·메시지 기준을 정하고 콘텐츠의 일관성을 검토하는 스킬.
+- [**banner-design**](ui-ux-pro-max/README.md#banner-design) — 소셜 미디어·광고·웹페이지·인쇄물의 용도와 규격에 맞춰 배너를 디자인하는 스킬.
+- [**design-system**](ui-ux-pro-max/README.md#design-system) — 디자인 토큰을 계층별로 구성하고 CSS 변수와 컴포넌트 명세를 정의하는 스킬.
+- [**ui-styling**](ui-ux-pro-max/README.md#ui-styling) — shadcn/ui와 Tailwind CSS로 접근성을 고려한 반응형 UI와 테마를 구현하는 스킬.
+- [**ui-ux-pro-max**](ui-ux-pro-max/README.md#ui-ux-pro-max) — 로컬 자료에서 색상·글꼴·UX 지침을 찾아 웹·모바일·데스크톱 UI를 설계하고 검토하는 스킬.
+- [**slides**](ui-ux-pro-max/README.md#slides) — 디자인 토큰과 Chart.js 차트를 활용해 반응형 HTML 발표자료를 만드는 스킬.
 
 ## ⛔ OFF 플러그인 (`_disabled/`, 22) — 켜야 사용
 
